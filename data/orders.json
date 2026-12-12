@@ -1,0 +1,94 @@
+{
+  "orders": [
+    {
+      "customer": "Priya Nair",
+      "eta": "delivered 5 Dec 2026",
+      "items": [
+        {
+          "name": "Vitamin C Brightening Serum 15%",
+          "price": 68.0,
+          "qty": 1
+        },
+        {
+          "name": "Gentle Gel Cleanser",
+          "price": 28.0,
+          "qty": 1
+        }
+      ],
+      "order_id": "ORD-1001",
+      "status": "delivered",
+      "total": 96.0
+    },
+    {
+      "customer": "Marcus Tan",
+      "eta": "9 Dec 2026",
+      "items": [
+        {
+          "name": "Hyaluronic Hydra Serum",
+          "price": 54.0,
+          "qty": 1
+        }
+      ],
+      "order_id": "ORD-1002",
+      "status": "shipped",
+      "total": 54.0
+    },
+    {
+      "customer": "Aisha Rahman",
+      "eta": "11 Dec 2026",
+      "items": [
+        {
+          "name": "Gentle Retinol Night Cream 0.2%",
+          "price": 72.0,
+          "qty": 1
+        },
+        {
+          "name": "Invisible Sunscreen SPF 50",
+          "price": 38.0,
+          "qty": 1
+        },
+        {
+          "name": "Gentle Gel Cleanser",
+          "price": 28.0,
+          "qty": 1
+        }
+      ],
+      "order_id": "ORD-1003",
+      "status": "processing",
+      "total": 138.0
+    },
+    {
+      "customer": "Daniel Lim",
+      "eta": "delivered 3 Dec 2026",
+      "items": [
+        {
+          "name": "Vitamin C Brightening Serum 15%",
+          "price": 68.0,
+          "qty": 2
+        },
+        {
+          "name": "Gentle Retinol Night Cream 0.2%",
+          "price": 72.0,
+          "qty": 1
+        }
+      ],
+      "order_id": "ORD-1004",
+      "status": "delivered",
+      "total": 208.0
+    },
+    {
+      "customer": "Sofia Chen",
+      "eta": "10 Dec 2026",
+      "items": [
+        {
+          "name": "Niacinamide 10% + Zinc Serum",
+          "price": 42.0,
+          "qty": 1
+        }
+      ],
+      "order_id": "ORD-1005",
+      "status": "shipped",
+      "total": 42.0
+    }
+  ]
+}
